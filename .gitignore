@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Direnv / env files
+.envrc
+.env
+.env.local
+
+# Python (in case a skill bundles scripts)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node (ditto)
+node_modules/
